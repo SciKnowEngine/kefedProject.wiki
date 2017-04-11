@@ -1,7 +1,7 @@
 # Technical Programming Elements
 
 1. Polymer to provide interactions with DIG 
-   a. (https://github.com/SciKnowEngine/digapp-ht)
+1a. (https://github.com/SciKnowEngine/digapp-ht)
 2. GraphMX / draw.io interface
    a. (https://github.com/jgraph/mxgraph)
 3. Ontologies (OBI + ECO)
