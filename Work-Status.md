@@ -1,0 +1,10 @@
+# Steps
+* Understand Polymer examples - Completed.
+* Comparing and reviewing draw.io and its compatibility with polymer - Completed.
+* Polymer workspace setup - Completed.
+* Examples - Elastic search Implementation - In Progress.
+* Understand DIG's Code and review code compatibility - In Progress.
+* Install mxGraph and Run(Base Step) - In Progress
+* Merge mxGRaph with Elastic search - In Progress
+* UML Modelling/ Documentation - In Progress
+* Create/Save Graph in DB - Not Yet Started
