@@ -1,4 +1,4 @@
-[Polymer Example](https://drive.google.com/file/d/0B6EiscNHfySrcjRQWC1NY2RSWDQ/view?usp=sharing)# Steps
+# Steps
 * Understand Polymer examples - Completed.
 * Comparing and reviewing draw.io and its compatibility with polymer - Completed.
 * Polymer workspace setup - Completed.
@@ -10,3 +10,4 @@
 * Create/Save Graph in DB - Not Yet Started
 
 [mxGraph Model](https://drive.google.com/file/d/0B6EiscNHfySrdHFnOGl0MVJPdFU/view?usp=sharing)
+[Polymer Example](https://drive.google.com/file/d/0B6EiscNHfySrcjRQWC1NY2RSWDQ/view?usp=sharing)
