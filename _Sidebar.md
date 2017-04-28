@@ -1,6 +1,6 @@
 * **[Home](Home)**
 * **[Work Plan](Work-Plan)**
-* **[Study Papers](Study_Papers)**
+* **[Study Papers](Study Papers)**
 * **Link**
 * **Link**
 * **Link**
