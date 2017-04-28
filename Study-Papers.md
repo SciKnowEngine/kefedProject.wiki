@@ -1,0 +1,12 @@
+# Initial papers
+
+* [PMID 9499101](http://europepmc.org/articles/PMC109540/)
+    * Figures 3 and 4, Table 3 challenge assay after immunization
+* [PMID 19224639]()
+Figure 1C and Supporting Information Table 1 challenge assay after immunization
+
+PMID 14671086
+Figure 1 antigen processing assay
+
+PMID 16982895
+Table 1 and Figures 1, 2, 3, 4 and 5 x-ray crystallography assay
