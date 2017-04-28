@@ -14,4 +14,6 @@ We will initially focus on Richardson et al 1998 (PMID 9499101) to flesh out in 
 # First Modeling Attempt Richardson et al 1998 - Fig 3 + 4
 
 ![KEfED model](documents/9499101-fig3+4-kefed.png)
+[\[pdf\]](documents/9499101-fig3+4-kefed.pdf)
 
+In discussion with Bjoern and the IEDB team, we found that 
