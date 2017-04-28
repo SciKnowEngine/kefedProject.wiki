@@ -13,5 +13,5 @@ We will initially focus on Richardson et al 1998 (PMID 9499101) to flesh out in 
 
 # First Modeling Attempt Richardson et al 1998 - Fig 3 + 4
 
-!(documents/9499101-fig3+4-kefed.png)
+![KEfED model](documents/9499101-fig3+4-kefed.png)
 
