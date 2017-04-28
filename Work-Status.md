@@ -8,3 +8,6 @@
 * Merge mxGRaph with Elastic search - In Progress
 * UML Modelling/ Documentation - In Progress
 * Create/Save Graph in DB - Not Yet Started
+
+
+![Draw IO Steps](https://drive.google.com/file/d/0B6EiscNHfySrdHFnOGl0MVJPdFU/view?usp=sharing)
