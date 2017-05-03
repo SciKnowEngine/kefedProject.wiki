@@ -20,7 +20,7 @@ We will initially focus on Richardson et al 1998 (PMID 9499101) to flesh out in 
 
 In discussion with Bjoern and the IEDB team, we need to tailor he model more precisely to the existing representation in IEDB. This includes referring to these elements from IEDB.
 
-1. Record for the paper: (http://www.iedb.org/result_v3.php?cookie_id=41b14d)
+1. Record for the paper: (http://www.iedb.org/reference/1006618)
 1. Record for the assay: (http://www.iedb.org/assay/1509122)
 1. Record for the epiptope: (http://www.iedb.org/epitope/53122)
 1. Note that we also want to frame our representation of the assays we are using directly to the structure of the 'Assay Finder' elements in the IEDB interface. 
