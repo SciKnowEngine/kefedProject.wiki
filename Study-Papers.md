@@ -37,7 +37,7 @@ with the following substructure for each data element.
 
 In order to make this more concrete, we now have defined ontological elements for this design based on the OoEVV model \(see [OOEVV Bioportal Page](http://bioportal.bioontology.org/ontologies/OOEVV)\) as expressed in a the following design spreadsheet:
 
-[IEDB OOEVV GOOGLE DOCS SPREADSHEET](https://docs.google.com/spreadsheets/d/1xug533BenLbluU8Jvbe_FTyVSwtkuG5XtRX7MF3QySg/edit?usp=sharing)
+> [GOOGLE DOCS SPREADSHEET](https://docs.google.com/spreadsheets/d/1xug533BenLbluU8Jvbe_FTyVSwtkuG5XtRX7MF3QySg/edit?usp=sharing)
 
 
  
