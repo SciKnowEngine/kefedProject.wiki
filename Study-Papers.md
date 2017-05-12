@@ -25,4 +25,17 @@ In discussion with Bjoern and the IEDB team, we need to tailor he model more pre
 1. Record for the epiptope: (http://www.iedb.org/epitope/53122)
 1. Note that we also want to frame our representation of the assays we are using directly to the structure of the 'Assay Finder' elements in the IEDB interface. 
 
+We redesigned this following feedback in order to match the existing design of the data in IEDB:
+
+![KEfED model](documents/9499101-fig3+4-v2-kefed_model.png)
+[\[pdf\]](documents/9499101-fig3+4-v2-kefed_model.pdf)
+
+with the following substructure for each data element.
+
+![KEfED model](documents/9499101-fig3+4-v2-data_structures.png)
+[\[pdf\]](documents/9499101-fig3+4-v2-data_structures.pdf)
+
+
+
+
  
