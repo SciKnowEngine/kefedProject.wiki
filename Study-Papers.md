@@ -60,13 +60,13 @@ As a worked example for the Richardson paper, we fleshed out the example in diag
 
 ## Elements
 
-![Elements](04_core_obi_elements.png)
+![Elements](documents/04_core_obi_elements.png)
 
 ## Modeling the Protocol 
 
-![Protocol](04_base_obi_protocol.png)
+![Protocol](documents/04_base_obi_protocol.png)
 
 ## Modeling how variables parameterize the Protocol Steps 
 
-![Variables](04_elements_variables_valueSpecs.png)
+![Variables](documents/04_elements_variables_valueSpecs.png)
  
