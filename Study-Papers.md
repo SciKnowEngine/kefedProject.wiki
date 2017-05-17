@@ -11,7 +11,7 @@
 
 We will initially focus on Richardson et al 1998 (PMID 9499101) to flesh out in detail.
 
-# First KEfED Model
+# Week 1
 
 **Richardson et al 1998 - Fig 3 + 4**
 
@@ -25,6 +25,8 @@ In discussion with Bjoern and the IEDB team, we need to tailor he model more pre
 1. Record for the epiptope: (http://www.iedb.org/epitope/53122)
 1. Note that we also want to frame our representation of the assays we are using directly to the structure of the 'Assay Finder' elements in the IEDB interface. 
 
+# Week 2
+
 We redesigned this following feedback in order to match the existing design of the data in IEDB:
 
 ![KEfED model](documents/9499101-fig3+4-v2-kefed_model.png)
@@ -35,9 +37,22 @@ with the following substructure for each data element.
 ![KEfED model](documents/9499101-fig3+4-v2-data_structures.png)
 [\[pdf\]](documents/9499101-fig3+4-v2-data_structures.pdf)
 
+Furthermore, one of the goals of this modeling work is also to add a 'part-of' relationship where a subsection of a more fine-grained model can be incorporated into a single process. It is currently unclear how to effectively model that in OBI.
+
+![KEfED model](documents/9499101-fig3+4-v2a-kefed_model.png)
+[\[pdf\]](documents/9499101-fig3+4-v2a-kefed_model.pdf)
+
+# Week 3
+
 In order to make this more concrete, we now have defined ontological elements for this design based on the OoEVV model \(see [OOEVV Bioportal Page](http://bioportal.bioontology.org/ontologies/OOEVV)\) as expressed in a the following design spreadsheet:
 
 > [GOOGLE DOCS SPREADSHEET](https://docs.google.com/spreadsheets/d/1xug533BenLbluU8Jvbe_FTyVSwtkuG5XtRX7MF3QySg/edit?usp=sharing)
+
+# Week 4
+
+Following feedback about disconnects between our model and the base OBI design and IEDB's implementation of elements of the model. We sought to redefine the KEfED formalism as closely aligned to existing OBI data as possible. 
+
+We therefore 
 
 
  
