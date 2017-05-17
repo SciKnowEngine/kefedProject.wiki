@@ -77,6 +77,10 @@ We provide two extensions to the existing OBI model here:
 
 ## Modeling how variables parameterize the Protocol Steps 
 
+Following James' work with Panepinto, we here use the three types of variables in a study design (whilst also defining a new class: `study design variable` as the single parent of all three). We also define the `parameterizes` object property to permit such variables to be connected to elements in the workflow. 
+
+Importantly, the relationship between `value specification` and the values that they can take is left open. We will specify it in more detail within our worked example. 
+
 <img src="documents/04_elements_variables_valueSpecs.png" width="550px" />
  
 ## Rewriting the Richardson et al. example 
