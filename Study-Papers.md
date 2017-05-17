@@ -60,9 +60,13 @@ As a worked example for the Richardson paper, we fleshed out the example in diag
 
 ## Elements
 
+Here we show the existing ontological elements we will be using for this example. These are all existing OBI classes. 
+
 <img src="documents/04_core_obi_elements.png" width="550px" />
 
 ## Modeling the Protocol 
+
+Again, here are the various classes and Object properties we will be using to model the skeleton of the workflow. N
 
 <img src="documents/04_base_obi_protocol.png" width="550px" />
 
