@@ -60,7 +60,7 @@ As a worked example for the Richardson paper, we fleshed out the example in diag
 
 ## Elements
 
-![Elements](documents/04_core_obi_elements.png | width = 100px)
+<img source="documents/04_core_obi_elements.png"/ style={width: 50%;}>
 
 ## Modeling the Protocol 
 
