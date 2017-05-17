@@ -52,7 +52,11 @@ In order to make this more concrete, we now have defined ontological elements fo
 
 Following feedback about disconnects between our model and the base OBI design and IEDB's implementation of elements of the model. We sought to redefine the KEfED formalism as closely aligned to existing OBI data as possible. 
 
-We therefore 
+We added some terms to OBI in this extension: [obi_kefed.ttl](documents/obi_kefed.ttl)
+Base OBI ontology: [obi.ttl](documents/obi.ttl)
+James Overton's example driven from Panepinto 2002 experiment: [Panepinto2002.ttl](documents/Panepinto2002.ttl)
+
+We therefore sought
 
 
  
