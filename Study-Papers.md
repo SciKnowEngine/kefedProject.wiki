@@ -66,7 +66,12 @@ Here we show the existing ontological elements we will be using for this example
 
 ## Modeling the Protocol 
 
-Again, here are the various classes and Object properties we will be using to model the skeleton of the workflow. N
+Again, here are the various classes and Object properties we will be using to model the skeleton of the workflow. 
+
+We provide two extensions to the existing OBI model here: 
+
+1. a `planned process` can `provide input to` and `receive input from` another planned process.
+2. We introduce the notion that a `planned process` can `have a first part`, meaning that the parts of a process can have a starting point defined. 
 
 <img src="documents/04_base_obi_protocol.png" width="550px" />
 
