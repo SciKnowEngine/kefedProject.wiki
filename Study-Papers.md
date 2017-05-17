@@ -1,3 +1,18 @@
+Table of Contents
+=================
+
+   * [Initial papers](#initial-papers)
+   * [Week 1](#week-1)
+   * [Week 2](#week-2)
+   * [Week 3](#week-3)
+   * [Week 4](#week-4)
+      * [Elements](#elements)
+      * [Modeling the Protocol](#modeling-the-protocol)
+      * [Modeling how variables parameterize the Protocol Steps](#modeling-how-variables-parameterize-the-protocol-steps)
+      * [Rewriting the Richardson et al. example](#rewriting-the-richardson-et-al-example)
+
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
+
 # Initial papers
 
 * [PMID 9499101](http://europepmc.org/articles/PMC109540/)
