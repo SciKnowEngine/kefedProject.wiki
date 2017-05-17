@@ -70,3 +70,9 @@ As a worked example for the Richardson paper, we fleshed out the example in diag
 
 <img src="documents/04_elements_variables_valueSpecs.png" width="550px" />
  
+## Rewriting the Richardson et al. example 
+
+<img src="documents/example_from_9499101_elements.png" width="550px" />
+<img src="documents/example_from_9499101_protocol.png" width="550px" />
+<img src="documents/example_from_9499101_protocol+variables.png" width="550px" />
+<img src="documents/example_from_9499101_variables+valueSpecs.png" width="550px" />
