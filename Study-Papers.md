@@ -56,7 +56,7 @@ To attempt to be able to fully express the KEfED methodology, we added some term
 Base OBI ontology: [obi.ttl](documents/obi.ttl)
 James Overton's example driven from Panepinto 2002 experiment: [Panepinto2002.ttl](documents/Panepinto2002.ttl)
 
-As a worked example for the Richardson paper, we fleshed out the example in diagrams to show how [the model defined above](#week 2) could be drawn out in this formalism. 
+As a worked example for the Richardson paper, we fleshed out the example in diagrams to show how [the model defined above](https://github.com/SciKnowEngine/kefedProject/wiki/Study-Papers#week-2) could be drawn out in this formalism. 
 
 
  
