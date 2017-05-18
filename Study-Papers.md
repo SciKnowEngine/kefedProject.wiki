@@ -142,4 +142,4 @@ Note that this representation only represents a set of possible experiments that
 
 The end product of this work is this model: `[pmid9499101_f3+4.ttl](documents/pmid9499101_f3+4.ttl)`
 
-The one piece of the figures that is not present in the model (shown in <span style="color:red">RED</span>. above) is the `realizes some (concretizes some 'plan specification')` relation between `whole_expt1:planned process` and `p1:protocol`. <span style="color:red">Help, please!</span>
+The one piece of the figures that is not present in the model (shown in RED above) is the `realizes some (concretizes some 'plan specification')` relation between `whole_expt1:planned process` and `p1:protocol`. **Help, please!**
