@@ -58,6 +58,27 @@
                    rdfs:label "natural language datum" .
 
 
+###  http://purl.org/ske/kefed/obi_kefed_0000115
+:obi_kefed_0000115 rdf:type owl:Class ;
+                   rdfs:subClassOf <http://purl.obolibrary.org/obo/OBI_0001933> ;
+                   <http://purl.obolibrary.org/obo/IAO_0000115> "A value specification that is based on names or other identifying strings" ;
+                   rdfs:label "nominal value specification" .
+
+
+###  http://purl.org/ske/kefed/obi_kefed_0000116
+:obi_kefed_0000116 rdf:type owl:Class ;
+                   rdfs:subClassOf <http://purl.obolibrary.org/obo/OBI_0001933> ;
+                   <http://purl.obolibrary.org/obo/IAO_0000115> "a value specification that uses terms from an ontology as its specified values" ;
+                   rdfs:label "ontological term value specfication" .
+
+
+###  http://purl.org/ske/kefed/obi_kefed_0000117
+:obi_kefed_0000117 rdf:type owl:Class ;
+                   rdfs:subClassOf <http://purl.obolibrary.org/obo/OBI_0001933> ;
+                   <http://purl.obolibrary.org/obo/IAO_0000115> "a value specification that specifies values expressed in natural language." ;
+                   rdfs:label "natural language value specification" .
+
+
 #################################################################
 #    General axioms
 #################################################################

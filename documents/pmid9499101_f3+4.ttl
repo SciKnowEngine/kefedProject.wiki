@@ -1,0 +1,145 @@
+@prefix : <http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318> a owl:Ontology ;
+	owl:imports <http://purl.org/ske/kefed/1.0> .
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000121
+
+:9499101_0000121 a owl:NamedIndividual , <http://purl.obolibrary.org/obo/OBI_0000272> ;
+	rdfs:label "9499101_p1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000122
+
+:9499101_0000122 a owl:NamedIndividual , <http://purl.obolibrary.org/obo/OBI_0500000> ;
+	<http://purl.obolibrary.org/obo/BFO_0000051> :9499101_0000121 ;
+	rdfs:label "9499101_sd1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000123
+
+:9499101_0000123 a owl:NamedIndividual , <http://purl.obolibrary.org/obo/OBI_0000011> ;
+	rdfs:label "9499101_whole_expt1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000124
+
+:9499101_0000124 a owl:NamedIndividual , <http://purl.obolibrary.org/obo/OBI_0100026> ;
+	rdfs:label "9499101_ho1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000125
+
+:9499101_0000125 a owl:NamedIndividual ;
+	rdfs:label "9499101_ivia1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000126
+
+:9499101_0000126 a owl:NamedIndividual ;
+	rdfs:label "9499101_pfca1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000127
+
+:9499101_0000127 a owl:NamedIndividual ;
+	rdfs:label "9499101_rf1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000128
+
+:9499101_0000128 a owl:NamedIndividual ;
+	rdfs:label "9499101_id_vb_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000129
+
+:9499101_0000129 a owl:NamedIndividual ;
+	rdfs:label "9499101_species_vb_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000130
+
+:9499101_0000130 a owl:NamedIndividual ;
+	rdfs:label "9499101_dose_schedule_description_vb_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000131
+
+:9499101_0000131 a owl:NamedIndividual ;
+	rdfs:label "9499101_adjuvant_description_vb_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000132
+
+:9499101_0000132 a owl:NamedIndividual ;
+	rdfs:label "9499101_route_vb_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000133
+
+:9499101_0000133 a owl:NamedIndividual ;
+	rdfs:label "9499101_immunogen_vb_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000134
+
+:9499101_0000134 a owl:NamedIndividual ;
+	rdfs:label "9499101_antigen_vb_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000135
+
+:9499101_0000135 a owl:NamedIndividual ;
+	rdfs:label "9499101_time_after_immunization_vb_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000136
+
+:9499101_0000136 a owl:NamedIndividual ;
+	rdfs:label "9499101_response_frequency_vb_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000138
+
+:9499101_0000138 a owl:NamedIndividual ;
+	rdfs:label "9499101_id_vs_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000139
+
+:9499101_0000139 a owl:NamedIndividual ;
+	rdfs:label "9499101_species_vs_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000140
+
+:9499101_0000140 a owl:NamedIndividual ;
+	rdfs:label "9499101_dose_schedule_description_vs_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000141
+
+:9499101_0000141 a owl:NamedIndividual ;
+	rdfs:label "9499101_adjuvant_description_vs_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000142
+
+:9499101_0000142 a owl:NamedIndividual ;
+	rdfs:label "9499101_route_vs_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000143
+
+:9499101_0000143 a owl:NamedIndividual ;
+	rdfs:label "9499101_immunogen_vs_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000144
+
+:9499101_0000144 a owl:NamedIndividual ;
+	rdfs:label "9499101_antigen_vs_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000145
+
+:9499101_0000145 a owl:NamedIndividual ;
+	rdfs:label "9499101_time_after_immunization_vs_1" .
+# 
+# http://www.semanticweb.org/gully/ontologies/2017/4/untitled-ontology-318#9499101_0000146
+
+:9499101_0000146 a owl:NamedIndividual ;
+	rdfs:label "9499101_response_frequency_vs_1" .
+# 
+# Generated by the OWL API (version 4.2.6.20160910-2108) https://github.com/owlcs/owlapi
