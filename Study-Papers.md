@@ -140,4 +140,6 @@ of an immunogen or antigen class as specified in OBI.
 
 Note that this representation only represents a set of possible experiments that could be performed by laying out the study design and protocol and saying what potential values each constant, parameter and measurement could take. Under KEfED, this would then be instantiated by performing metadata propagation from the start of the protocol to any dependent variables that provide measurements. 
 
-This will be dealt with at a later stage. 
+The end product of this work is this model: `[pmid9499101_f3+4.ttl](documents/pmid9499101_f3+4.ttl)`
+
+The one piece of the figures that is not present in the model (shown in <span style="color:red">RED</span>. above) is the object relation between `whole_expt1:planned process` and `p1:protocol`.
