@@ -100,7 +100,29 @@ Importantly, the relationship between `value specification` and the values that 
  
 ## Rewriting the Richardson et al. example 
 
+Here we define the elements needed for the simple top level Richardson example. 
+
+### Elements
+
+There are new elements:
+
+1. `name measurement datum` and `nominal value specification` classes to denote data that corresponds to named elements. This could be extended to denote naming conventions in various domains. This is different from the `categorical measurement datum` and `categorical value specification` since we are referring to data that are simply names of things rather than being groups of things (note: 'Nominal' might need to be changed, since that has some proscribed meaning corresponding closely to the categorical value specification) 
+2. `ontological term value specification` is designed to accommodate the common situation where we want to use an ontological data structure as the value of a given variable.  
+3. `natural language measurement datum` and `natural language value specification` classes denote data that corresponds to simple free text in data fields. 
+
 <img src="documents/example_from_9499101_elements.png" width="550px" />
+
+### Protocol
+
+The representation links a `study design` instance to a `protocol` instance. This is `realized` and `concretized` by a single high level `planned process` that denotes the entire workflow. This process is then decomposed by `has part` properties into constituent processes that use the `has specified input` and `has specified output` properties to denote interactions with lower-level `planned process` instances. 
+
+We also use the `is first part of` property to denote the starting point of the process (which is crucial for metadata propagation).    
+
 <img src="documents/example_from_9499101_protocol.png" width="550px" />
+
+### Variables
+
+Here, we define several instances of the 'study design constant variable`, 'study design independent variable`, and `study design dependent variable` classes and link them using our new `parametrizes` object property to elements of the protocol. 
+
 <img src="documents/example_from_9499101_protocol+variables.png" width="550px" />
 <img src="documents/example_from_9499101_variables+valueSpecs.png" width="550px" />
