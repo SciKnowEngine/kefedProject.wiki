@@ -1,6 +1,7 @@
 Table of Contents
 =================
 
+   * [Table of Contents](#table-of-contents)
    * [Initial papers](#initial-papers)
    * [Week 1](#week-1)
    * [Week 2](#week-2)
@@ -10,6 +11,9 @@ Table of Contents
       * [Modeling the Protocol](#modeling-the-protocol)
       * [Modeling how variables parameterize the Protocol Steps](#modeling-how-variables-parameterize-the-protocol-steps)
       * [Rewriting the Richardson et al. example](#rewriting-the-richardson-et-al-example)
+         * [Elements](#elements-1)
+         * [Protocol](#protocol)
+         * [Variables](#variables)
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
 
@@ -125,4 +129,14 @@ We also use the `is first part of` property to denote the starting point of the 
 Here, we define several instances of the 'study design constant variable`, 'study design independent variable`, and `study design dependent variable` classes and link them using our new `parametrizes` object property to elements of the protocol. 
 
 <img src="documents/example_from_9499101_protocol+variables.png" width="550px" />
+
+### Value Specifications
+
+Finally, we specify various value specifications, with some informal attempts to provide details of specifications for specific data types. At present, we specify the `immunogen` and `antigen` variables by pointing to an appropriate instance 
+of an immougen or antigen. 
+
 <img src="documents/example_from_9499101_variables+valueSpecs.png" width="550px" />
+
+Note that this representation only represents a set of possible experiments that could be performed by laying out the study design and protocol and saying what potential values each constant, parameter and measurement could take. Under KEfED, this would then be instantiated by performing metadata propagation from the start of the protocol to any dependent variables that provide measurements. 
+
+This will be dealt with at a later stage. 
