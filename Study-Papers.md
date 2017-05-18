@@ -134,7 +134,7 @@ Here, we define several instances of the 'study design constant variable`, 'stud
 ### Value Specifications
 
 Finally, we specify various value specifications, with some informal attempts to provide details of specifications for specific data types. At present, we specify the `immunogen` and `antigen` variables by pointing to an appropriate instance 
-of an immougen or antigen. 
+of an immunogen or antigen class as specified in OBI. 
 
 <img src="documents/example_from_9499101_variables+valueSpecs.png" width="550px" />
 
