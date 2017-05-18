@@ -1,4 +1,4 @@
-Table of Contents
+TTable of Contents
 =================
 
    * [Table of Contents](#table-of-contents)
@@ -14,6 +14,7 @@ Table of Contents
          * [Elements](#elements-1)
          * [Protocol](#protocol)
          * [Variables](#variables)
+         * [Value Specifications](#value-specifications)
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
 
