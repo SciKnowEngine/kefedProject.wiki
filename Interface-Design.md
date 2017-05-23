@@ -17,3 +17,6 @@ We use the mxgraph application platform as the base for the application with the
      - planned-process links to terminology + names etc. 
 4. Capability to save + load KEfED model to the underlying database 
 5. HOW TO ORGANIZE MODELS ON THE SERVER? USE A FILE DIRECTORY STRUCTURE.
+-----
+
+
