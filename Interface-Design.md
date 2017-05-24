@@ -1,0 +1,22 @@
+# Basic plan + capabilities 
+
+We use the mxgraph application platform as the base for the application with the following components:
+
+1. list of resources on the left : drawn from OBI terms + capability of adding new elements.
+     - use the basic element set of graphics
+2. main drawing palette with drag and drop from the left hand panel of resources
+     - move elements around
+     - draw edges between nodes: 
+         - [variable] ---parameterize--> [material-entity/measurement-datum/planned-process]
+         - [material-entity/measurement-datum] ---is_specified_input_to --> [planned-process]
+         - [planned-process] ---is_specified_output_of --> [material-entity/measurement-datum]
+         - [planned-process] ---provides_input_to --> [planned-process]
+3. edit / add metadata to each element
+     - variables link to value specifications
+     - material-entity links to the terminology + names etc. 
+     - planned-process links to terminology + names etc. 
+4. Capability to save + load KEfED model to the underlying database 
+5. HOW TO ORGANIZE MODELS ON THE SERVER? USE A FILE DIRECTORY STRUCTURE.
+-----
+
+
