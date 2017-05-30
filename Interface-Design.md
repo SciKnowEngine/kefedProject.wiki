@@ -19,6 +19,7 @@ We use the mxgraph application platform as the base for the application with the
 5. Create an organization of models on the server based on 'Study Design'.
 6. Zoom into the sub-processes in a service process to nest models together.
 7. Functions that are implemented in the `draw.io` / `mxGraph` interface:
-     - ![Menubar](documents/menubar.png)
+![Menubar](documents/menubar.png)
+     - This includes Zoom, Undo/Redo and Menu items
 -----
 # Milestones
