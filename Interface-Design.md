@@ -17,7 +17,8 @@ We use the mxgraph application platform as the base for the application with the
      - planned-process links to terminology + names etc. 
 4. Capability to save + load KEfED model to the underlying database 
 5. Create an organization of models on the server based on 'Study Design'.
-6. Zoom into the sub-processes in a service process to nest models together.  
+6. Zoom into the sub-processes in a service process to nest models together.
+7. Functions that are implemented in the `draw.io` / `mxGraph` interface:
+     - ![Menubar](documents/menubar.png)
 -----
-List of 
-
+# Milestones
