@@ -23,3 +23,12 @@ We use the mxgraph application platform as the base for the application with the
      - This includes Zoom, Undo/Redo and Menu items
 -----
 # Milestones
+
+1. Basic interface design template complete.
+2. Drag and drop functionality with basic elements complete.
+3. Drag and drop functionality with OBI elements complete.
+4. Manual construction of an OBI-compatible model complete
+5. Storage and retrieval of an OBI-compatible model complete.
+6. Implement methods for defining sub-processes within a process.
+
+7. Develop the spreadsheet component. 
