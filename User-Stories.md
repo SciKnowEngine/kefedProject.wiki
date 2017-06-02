@@ -16,10 +16,11 @@ This [webpage](https://zube.io/blog/agile-project-management-workflow-for-github
 
 * *Users* - all general users of the system or the database
     * *DB Users* - users of the database
-        * *Analysts* - users of the database who mainly create syntheses over large number of data elements
-        * *Bench Scientists* - users of the database who use it to support their own bench work 
+        * *Bioinformaticists* - users of the database who mainly create syntheses over large number of data elements
+        * *Experimentalists* - users of the database who use it to support their own bench work 
     * *Authors of scientific papers* - scientists, whose work is curated into the database
     * *DB Curators* - staff of the database who are responsible for populating it from the literature
     * *DB Engineers* - staff of the database who are responsible for building, maintaining and managing the database
     * *DB Leadership* - decision makers for the database project 
+    * *DB Project Manager* - the person responsible for day-to-day running of the database
     * *Ontologists* - data scientists responsible for providing standardized terms that may be used to annotate data in the database.  
