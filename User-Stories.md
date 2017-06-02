@@ -12,7 +12,7 @@ To do this, we are following an agile programming design process based on ['User
 
 # Roles
 
-* Users - all general users of the system or the database
+* _Users_ - all general users of the system or the database
     * DB Users - users of the database
         * Analysts - users of the database who mainly create syntheses over large number of data elements
         * Bench Scientists - users of the database who use it to support their own bench work 
