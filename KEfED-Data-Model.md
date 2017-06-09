@@ -5,4 +5,4 @@ Basic design of the data model in the software. Ideally, I would like to store t
 In order to make this representation as *explicit* as possible, when instantiated for the example presented from the Richardson et al. 1998, the data look like this (for a single line in the data table). Note also that this reflects a calculation that aggregates the data over all entries in the table. The data in the papers themselves are MUCH more complex and have a more detailed data structure.  
 
 ![Example](documents/kefed_iedb_data_example.png)
-[Full Size Image](documents/kefed_iedb_data_example.png)
+[\[full-size image\]](documents/kefed_iedb_data_example.png)
