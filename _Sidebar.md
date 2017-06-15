@@ -2,6 +2,6 @@
 * **[Work Plan](Work-Plan)**
 * **[Study Papers](Study-Papers)**
 * **[Interface Design](Interface-Design)**
-* **[KEfED Data Model](KEfED-Data-Model)**
+* **[KEfED OBI Model](KEfED-OBI-Model)**
 * **[User Stories](User-Stories)**
 * **[OBI Notes](OBI-Notes)**
