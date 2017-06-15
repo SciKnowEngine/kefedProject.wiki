@@ -15,6 +15,7 @@ Table of Contents
          * [Protocol](#protocol)
          * [Variables](#variables)
          * [Value Specifications](#value-specifications)
+   * [Week 8](#week-8)
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
 
