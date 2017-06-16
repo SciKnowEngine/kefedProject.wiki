@@ -4,6 +4,6 @@
 * **[2. The kefed.io system](kefed.io)**
     * [Milestones and Tasks](kefed.io-Milestones-and-Tasks)
     * [User Stories](User-Stories)
-* **[2. KEfED OBI Model](KEfED-OBI-Model)**
-* **[Karma Modeling](Karma-Modeling)**
-* **[OBI Notes](OBI-Notes)**
+* **[3. KEfED OBI Model](KEfED-OBI-Model)**
+    * **[OBI Notes](OBI-Notes)**
+* **[4. Karma Modeling](Karma-Modeling)**
