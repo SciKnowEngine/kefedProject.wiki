@@ -89,7 +89,7 @@ This returns all data from the relevant epitope page pertaining to a assay type 
 
 Data table we use for Karma Modeling: [data_from_james_query_whole_db_invivoassay.csv](documents/data_from_james_query_whole_db_invivoassay.csv)
 
-# Karma Model
+# Karma Model, iteration 1
 
 ![Screenshot](documents/karma_screenshot.png)
 [\[png\]](documents/karma_screenshot.png)
@@ -97,3 +97,16 @@ Data table we use for Karma Modeling: [data_from_james_query_whole_db_invivoassa
 The model file for this is here: 
 
 * [data_from_james_query_whole_db_invivoassay.csv-model_part01.ttl.txt](documents/data_from_james_query_whole_db_invivoassay.csv-model_part01.ttl.txt)
+
+We are here concerned with reconstructing the structure of data for an `Investigation` linked to a `Study Design Execution` which then links to an `Experiment`. This `Experiment` then uses `has_participant` links to `Data Item` instances that are then linked to `Value Specification` instances to provide actual data elements. The additional KEfED class `provenance_context` then ties together data records from each row to create a full-kefed-enabled data table. 
+
+This model is legitimately linked data, is based on OBI and uses data from IEDB 'as is'.
+
+Some observations:
+
+1. The core idea seems to work quite well. We still need to build the whole model for the example data and then run SPARQL queries over the data to validate it. This should be one of the evaluations of this work and can serve as the basis for then 'exploding' the data by going deeper into the experimental design of each experiment.
+1. The models are large, causing Karma to slow down significantly. Chatting to Dipsy about this, she suggests that we break up the model into separate pieces. 
+    * One problem with this is that the model shown uses randomly generated URIs using python's `uuid` function. This would not translate between models and so we'd need to figure out a better way of assigning anonymous uris. Shouldn't be too difficult to fix.
+1. The modeling process is quite complicated, involving several connected motifs of `Data Item`/`Value Specification`/`value` all linked to the `provenance_context` for each data element. 
+    * Again following a conversation with Dispy about possibly scripting the generation of these motifs to automate the model generation, she points out that there's a section in the model file that contains the history of the various commands executed to build a model. She says that we might be able to hack that part of the file to load new elements.
+    * If we do this, we need to load the new model in Karma, publish it and then save it since all the R2RML data will be regenerated from the execution of the new commands. This is worth investigating.  
