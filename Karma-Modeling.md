@@ -94,4 +94,6 @@ Data table we use for Karma Modeling: [data_from_james_query_whole_db_invivoassa
 ![Screenshot](documents/karma_screenshot.png)
 [\[png\]](documents/karma_screenshot.png)
 
-The model file for this is here: [data_from_james_query_whole_db_invivoassay.csv-model_part01.ttl.txt](documents/data_from_james_query_whole_db_invivoassay.csv-model_part01.ttl.txt)
+The model file for this is here: 
+
+* [data_from_james_query_whole_db_invivoassay.csv-model_part01.ttl.txt](documents/data_from_james_query_whole_db_invivoassay.csv-model_part01.ttl.txt)
