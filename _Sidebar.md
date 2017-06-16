@@ -1,8 +1,8 @@
 * **[Home](Home)**
 * **[Work Plan](Work-Plan)**
-* **[Study Papers](Study-Papers)**
-* **[Karma Modeling](Karma-Modeling)**
-* **[Interface Design](Interface-Design)**
-* **[KEfED OBI Model](KEfED-OBI-Model)**
+* **[1: Study Papers](Study-Papers)**
+* **[2. Interface Design](Interface-Design)**
 * **[User Stories](User-Stories)**
+* **[2. KEfED OBI Model](KEfED-OBI-Model)**
+* **[Karma Modeling](Karma-Modeling)**
 * **[OBI Notes](OBI-Notes)**
