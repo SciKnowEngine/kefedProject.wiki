@@ -24,3 +24,5 @@ This [webpage](https://zube.io/blog/agile-project-management-workflow-for-github
     * *DB Leadership* - decision makers for the database project 
     * *DB Project Manager* - the person responsible for day-to-day running of the database
     * *Ontologists* - data scientists responsible for providing standardized terms that may be used to annotate data in the database.  
+
+[User Stories as Github Issues](https://github.com/SciKnowEngine/kefed.io/issues?q=is%3Aopen+is%3Aissue+label%3A%22User+Story%22)
