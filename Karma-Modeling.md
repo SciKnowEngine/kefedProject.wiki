@@ -1,15 +1,24 @@
-# Initial Methods and Approach
-
 # IEDB Data
+This is concerned with working with the data from the IEDB system to act as a suitable target for the overall project. 
 
-Following development for a couple of weeks on getting the underlying data model / schema sorted out for the KEfED interface, we started working with the data from the IEDB system to act as a suitable target for the overall project. 
+James Overton specified a query that we can process on the server (with columns as follows):
 
-James Overton was kind enough to specify a query that we can process on the server (with 3 added columns for the measurement outcome):
+* reference 
+* host 
+* in vivo process 1
+   * adjuvant
+   * route
+   * dose_schedule
+* iv1 immunogen
+* iv1 immunogen-containing object 
+* antibody
+* antigen
+* assay
+* results
 
 ```
-
--- Use the reference_id to select from the `bcell` table.
--- Looking at https://github.com/SciKnowEngine/kefedProject/wiki/Study-Papers#week-2
+-- Given our initial modeling work on Fig 3 + 4 from Richardson 1998, 
+-- Use the assay_type to select from the `bcell` table.
 -- these are approximately the columns we want:
 
 SELECT
@@ -64,16 +73,21 @@ SELECT
   bcell.as_inequality AS inequality,
   bcell.as_type_id AS type_id
   
-  
 FROM bcell
 LEFT JOIN assay_type ON bcell.as_type_id = assay_type.assay_type_id
 LEFT JOIN object AS iv1_immunogen ON bcell.iv1_imm_object_id = iv1_immunogen.object_id
 LEFT JOIN object AS iv1_container ON bcell.iv1_con_object_id = iv1_container.object_id
 LEFT JOIN object AS antigen ON bcell.ant_object_id = antigen.object_id
 LEFT JOIN article ON bcell.reference_id = article.reference_id
-WHERE assay_type.assay_type = "in vivo assay" 
-and article.pubmed_id = 9499101;
+WHERE assay_type.assay_type = "in vivo assay";
 ```
-This returns all data from the relevant epitope page pertaining to a given reference based on the high-level design pattern we developed on the call last week. 
+This returns all data from the relevant epitope page pertaining to a assay type based on a high-level KEfED design pattern. 
 
-What we can now do is map this directly to a linked data version using Karma!
+## Data
+
+[\[IEDB Download Page\]](http://www.iedb.org/database_export_v3.php)[\[Schema\]](http://www.iedb.org/doc/iedb_public_erd.pdf)[\[sql dump\]](http://www.iedb.org/downloader.php?file_name=doc/iedb_public.sql.gz)
+
+Data table we use for Karma Modeling: 
+
+# Karma Models
+
