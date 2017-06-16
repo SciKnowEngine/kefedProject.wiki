@@ -1,7 +1,7 @@
 # IEDB Data
 This is concerned with working with the data from the IEDB system to act as a suitable target for the overall project. 
 
-James Overton specified a query that we can process on the server (with columns as follows):
+James Overton specified a query that we can process on the server. We then edited this somewhat with the following columns:
 
 * reference 
 * host 
@@ -89,5 +89,8 @@ This returns all data from the relevant epitope page pertaining to a assay type 
 
 Data table we use for Karma Modeling: [data_from_james_query_whole_db_invivoassay.csv](documents/data_from_james_query_whole_db_invivoassay.csv)
 
-# Karma Models
+# Karma Model
+
+![Screenshot](documents/karmaScreenShot.png)
+
 
