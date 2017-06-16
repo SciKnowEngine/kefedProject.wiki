@@ -31,4 +31,16 @@ We use the mxgraph application platform as the base for the application with the
 5. Storage and retrieval of an OBI-compatible model complete.
 6. Implement methods for defining sub-processes within a process.
 
-7. Develop the spreadsheet component. 
+7. Develop the spreadsheet component.
+
+# Technical Programming Elements
+
+1. Polymer to provide interactions with DIG
+    1. (https://github.com/SciKnowEngine/digapp-ht)
+1. GraphMX / draw.io interface
+    1. (https://github.com/jgraph/mxgraph)
+1. Ontologies (OBI + ECO)
+    1. OBI: (http://obi-ontology.org/) 
+    1. Use the OWL-api library to work with ontologies in Java  (http://owlapi.sourceforge.net/)
+    1. Use Blazegraph system for linked data (blazegraph.com)
+1. Spring Boot for the server side of the system 
