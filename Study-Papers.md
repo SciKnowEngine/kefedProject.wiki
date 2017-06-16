@@ -1,3 +1,5 @@
+Here we describe initial KEfED modeling efforts restricted to a set of four papers that are curated into the IEDB. This provides the initial models that we will then attempt to model in a KEfED-enabled OBI-derived formalism.   
+
 Table of Contents
 =================
 
