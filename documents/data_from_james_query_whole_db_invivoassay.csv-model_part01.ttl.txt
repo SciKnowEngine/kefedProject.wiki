@@ -1,0 +1,2301 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix cito: <http://purl.org/spar/cito/> .
+@prefix rdfa: <http://www.w3.org/ns/rdfa#> .
+@prefix protege: <http://protege.stanford.edu/plugins/owl/protege#> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+@prefix schema: <http://schema.org/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix ro: <http://purl.obolibrary.org/obo/ro.owl#> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix subsets: <http://purl.obolibrary.org/obo/ro/subsets#> .
+@prefix bfo: <http://www.ifomis.org/bfo/1.1#> .
+@prefix cc: <http://creativecommons.org/ns#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix erudite: <http://bigdatau.isi.edu/erudite/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1bioq7t94x1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "data_from_james_query_whole_db_invivoassay.csv" ;
+	km-dev:modelPublicationTime "1497628931364"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"pubmed_id\"}],[{\"columnName\":\"bcell_id\"}],[{\"columnName\":\"iv1_adjuvant_list\"},{\"columnName\":\"Values\"}],[{\"columnName\":\"host_taxon_id\"}],[{\"columnName\":\"location\"}],[{\"columnName\":\"iv1_adjuvant_data_item\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"temp\"}],[{\"columnName\":\"host_taxon_data_item_uri\"}],[{\"columnName\":\"experiment_uri\"}],[{\"columnName\":\"iv1_adjuvant_list\"},{\"columnName\":\"Values\"}],[{\"columnName\":\"host_taxon_value_specification_uri\"}],[{\"columnName\":\"iv1_adjuvant_value_specification\"}],[{\"columnName\":\"prov_ctx_uri\"}],[{\"columnName\":\"response_boolean_value\"}],[{\"columnName\":\"iv1_adjuvant_data_item\"}],[{\"columnName\":\"host_taxon_uri\"}]]" ;
+	km-dev:hasModelLabel "data_from_james_query_whole_db_invivoassay.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"host_taxon_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"host_taxon_uri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return \\\"http://purl.obolibrary.org/obo/NCBITaxon_\\\" + getValue(\\\"host_taxon_id\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_id\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"pubmed_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"experiment_uri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return 'http://www.iedb.org/lod/provenanceContext' +getValue(\\\"pubmed_id\\\") + '__' + getValue(\\\"location\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"pubmed_id\\\"}]},{\\\"value\\\":[{\\\"columnName\\\":\\\"location\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"experiment_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"bcell_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"prov_ctx_uri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return 'http://www.iedb.org/lod/provenance_context' + getValue(\\\"bcell_id\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"bcell_id\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"prov_ctx_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"host_taxon_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"host_taxon_data_item_uri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import uuid\\nuuid = uuid.uuid4()\\nreturn 'http://www.iedb.org/lod/data_item/' + str(uuid)\\n\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_data_item_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"host_taxon_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"host_taxon_data_item_uri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return getValue(\\\"host_taxon_id\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_id\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_data_item_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"host_taxon_data_item_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"host_taxon_value_specification_uri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import uuid\\nuristem = 'http://www.iedb.org/lod/value_specification/'\\nuuid = uuid.uuid4()\\nreturn uristem + str(uuid)\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_value_specification_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"OrganizeColumnsCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"orderedColumns\",
+                \"type\": \"orderedColumns\",
+                \"value\": [
+                    {
+                        \"visible\": true,
+                        \"name\": \"experiment_uri\",
+                        \"id\": [{\"columnName\": \"experiment_uri\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"bcell_id\",
+                        \"id\": [{\"columnName\": \"bcell_id\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"prov_ctx_uri\",
+                        \"id\": [{\"columnName\": \"prov_ctx_uri\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"pubmed_id\",
+                        \"id\": [{\"columnName\": \"pubmed_id\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"reference_id\",
+                        \"id\": [{\"columnName\": \"reference_id\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"host_taxon_id\",
+                        \"id\": [{\"columnName\": \"host_taxon_id\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"host_taxon_data_item_uri\",
+                        \"id\": [{\"columnName\": \"host_taxon_data_item_uri\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"host_taxon_value_specification_uri\",
+                        \"id\": [{\"columnName\": \"host_taxon_value_specification_uri\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"host_taxon_uri\",
+                        \"id\": [{\"columnName\": \"host_taxon_uri\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"host_age\",
+                        \"id\": [{\"columnName\": \"host_age\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_process_type\",
+                        \"id\": [{\"columnName\": \"iv1_process_type\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_adjuvants\",
+                        \"id\": [{\"columnName\": \"iv1_adjuvants\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_adjuvant_stripped\",
+                        \"id\": [{\"columnName\": \"iv1_adjuvant_stripped\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"children\": \"[{\\\"visible\\\":true,\\\"name\\\":\\\"Values\\\",\\\"id\\\":[{\\\"columnName\\\":\\\"iv1_adjuvant_data_item\\\"},{\\\"columnName\\\":\\\"Values\\\"}]}]\",
+                        \"name\": \"iv1_adjuvant_data_item\",
+                        \"id\": [{\"columnName\": \"iv1_adjuvant_data_item\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_route\",
+                        \"id\": [{\"columnName\": \"iv1_route\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_dose_schedule\",
+                        \"id\": [{\"columnName\": \"iv1_dose_schedule\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_immunogen_type\",
+                        \"id\": [{\"columnName\": \"iv1_immunogen_type\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_immunogen_sub_type\",
+                        \"id\": [{\"columnName\": \"iv1_immunogen_sub_type\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_immunogen_description\",
+                        \"id\": [{\"columnName\": \"iv1_immunogen_description\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_immunogen_organism_id\",
+                        \"id\": [{\"columnName\": \"iv1_immunogen_organism_id\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_container_type\",
+                        \"id\": [{\"columnName\": \"iv1_container_type\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_container_sub_type\",
+                        \"id\": [{\"columnName\": \"iv1_container_sub_type\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"iv1_container_description\",
+                        \"id\": [{\"columnName\": \"iv1_container_description\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"ab_type\",
+                        \"id\": [{\"columnName\": \"ab_type\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"ab_materials_assayed\",
+                        \"id\": [{\"columnName\": \"ab_materials_assayed\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"ab_immunoglobulin_domain\",
+                        \"id\": [{\"columnName\": \"ab_immunoglobulin_domain\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"antigen_type\",
+                        \"id\": [{\"columnName\": \"antigen_type\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"antigen_sub_type\",
+                        \"id\": [{\"columnName\": \"antigen_sub_type\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"antigen_description\",
+                        \"id\": [{\"columnName\": \"antigen_description\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"antigen_organism_id\",
+                        \"id\": [{\"columnName\": \"antigen_organism_id\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"assay_type\",
+                        \"id\": [{\"columnName\": \"assay_type\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"assay_type_name\",
+                        \"id\": [{\"columnName\": \"assay_type_name\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"num_subjects\",
+                        \"id\": [{\"columnName\": \"num_subjects\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"num_responded\",
+                        \"id\": [{\"columnName\": \"num_responded\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"response_frequency\",
+                        \"id\": [{\"columnName\": \"response_frequency\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"location\",
+                        \"id\": [{\"columnName\": \"location\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"char_value\",
+                        \"id\": [{\"columnName\": \"char_value\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"num_value\",
+                        \"id\": [{\"columnName\": \"num_value\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"inequality\",
+                        \"id\": [{\"columnName\": \"inequality\"}]
+                    },
+                    {
+                        \"visible\": true,
+                        \"name\": \"type_id\",
+                        \"id\": [{\"columnName\": \"type_id\"}]
+                    }
+                ]
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [
+            \"Transformation\",
+            \"IgnoreInBatch\"
+        ]
+    },
+    {
+        \"commandName\": \"SplitValuesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iv1_adjuvants\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"delimiter\",
+                \"type\": \"other\",
+                \"value\": \";\"
+            },
+            {
+                \"name\": \"newColName\",
+                \"type\": \"other\",
+                \"value\": \"iv1_adjuvant_stripped\"
+            },
+            {
+                \"name\": \"newHNodeId\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iv1_adjuvant_stripped\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"iv1_adjuvant_stripped\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"cv = constant_variables()\\nuri = build_uuid_uri(cv['stem']+'value_specification/')\\nreturn uri\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"temp\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SplitValuesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iv1_adjuvant_stripped\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"delimiter\",
+                \"type\": \"other\",
+                \"value\": \";\"
+            },
+            {
+                \"name\": \"newColName\",
+                \"type\": \"other\",
+                \"value\": \"iv1_adjuvant_data_item\"
+            },
+            {
+                \"name\": \"newHNodeId\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SplitValuesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iv1_adjuvant_stripped\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"delimiter\",
+                \"type\": \"other\",
+                \"value\": \";\"
+            },
+            {
+                \"name\": \"newColName\",
+                \"type\": \"other\",
+                \"value\": \"temp\"
+            },
+            {
+                \"name\": \"newHNodeId\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iv1_adjuvant_data_item\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"iv1_adjuvant_value_specification\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"cv = constant_variables()\\nuri = build_uuid_uri(cv['stem']+'value_specficiation/')\\nreturn uri\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iv1_adjuvant_value_specification\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SplitValuesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iv1_adjuvant_stripped\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"delimiter\",
+                \"type\": \"other\",
+                \"value\": \";\"
+            },
+            {
+                \"name\": \"newColName\",
+                \"type\": \"other\",
+                \"value\": \"iv1_adjuvant_list\"
+            },
+            {
+                \"name\": \"newHNodeId\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"char_value\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"response_boolean_value\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"if getValue(\\\"char_value\\\") == 'Positive':\\n    return True\\nelse: \\n    return False\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"char_value\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"response_boolean_value\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"host_taxon_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2002/07/owl#Class\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://www.w3.org/2002/07/owl#Class1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://www.w3.org/2002/07/owl#Class\",
+                    \"DomainId\": \"http://www.w3.org/2002/07/owl#Class1\",
+                    \"isPrimary\": true,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"owl:Class1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"experiment_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.org/ske/kefed/kefed_obi_0000156\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.org/ske/kefed/kefed_obi_00001561\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://purl.org/ske/kefed/kefed_obi_0000156\",
+                    \"DomainId\": \"http://purl.org/ske/kefed/kefed_obi_00001561\",
+                    \"isPrimary\": true,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"http://purl.org/ske/kefed/kefed_obi_0000156/kefed_obi_00001561 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"experiment_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"experiment_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"experiment_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.org/ske/kefed/kefed_obi_0000159\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.org/ske/kefed/kefed_obi_00001591\"
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"experiment_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"experiment_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"host_taxon_data_item_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.obolibrary.org/obo/IAO_0000027\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.obolibrary.org/obo/IAO_00000271\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://purl.obolibrary.org/obo/IAO_0000027\",
+                    \"DomainId\": \"http://purl.obolibrary.org/obo/IAO_00000271\",
+                    \"isPrimary\": true,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"obo:IAO_00000271 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_data_item_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_data_item_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"host_taxon_value_specification_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.obolibrary.org/obo/OBI_0001933\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.obolibrary.org/obo/OBI_00019331\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://purl.obolibrary.org/obo/OBI_0001933\",
+                    \"DomainId\": \"http://purl.obolibrary.org/obo/OBI_00019331\",
+                    \"isPrimary\": true,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"obo:OBI_00019331\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_value_specification_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"host_taxon_value_specification_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"prov_ctx_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.org/dc/terms/ProvenanceStatement\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.org/dc/terms/ProvenanceStatement1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://purl.org/dc/terms/ProvenanceStatement\",
+                    \"DomainId\": \"http://purl.org/dc/terms/ProvenanceStatement1\",
+                    \"isPrimary\": true,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"dct:ProvenanceStatement1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"prov_ctx_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"prov_ctx_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"prov_ctx_uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.org/ske/kefed/kefed_obi_0000156\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.org/ske/kefed/kefed_obi_00001561\"
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"prov_ctx_uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"prov_ctx_uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iv1_adjuvant_data_item\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.obolibrary.org/obo/IAO_0000027\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.obolibrary.org/obo/IAO_00000272\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://purl.obolibrary.org/obo/IAO_0000027\",
+                    \"DomainId\": \"http://purl.obolibrary.org/obo/IAO_00000272\",
+                    \"isPrimary\": true,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"obo:IAO_00000272 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iv1_adjuvant_data_item\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iv1_adjuvant_data_item\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iv1_adjuvant_value_specification\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.obolibrary.org/obo/OBI_0001933\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://purl.obolibrary.org/obo/OBI_00019332\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://purl.obolibrary.org/obo/OBI_0001933\",
+                    \"DomainId\": \"http://purl.obolibrary.org/obo/OBI_00019332\",
+                    \"isPrimary\": true,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"obo:OBI_00019332 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iv1_adjuvant_value_specification\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iv1_adjuvant_value_specification\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"UnassignSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [
+                    {\"columnName\": \"iv1_adjuvant_list\"},
+                    {\"columnName\": \"Values\"}
+                ]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": []
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iv1_adjuvant_list\\\"},{\\\"columnName\\\":\\\"Values\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iv1_adjuvant_list\\\"},{\\\"columnName\\\":\\\"Values\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [
+                    {\"columnName\": \"iv1_adjuvant_list\"},
+                    {\"columnName\": \"Values\"}
+                ]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://purl.obolibrary.org/obo/OBI_0001933\",
+                    \"DomainId\": \"http://purl.obolibrary.org/obo/OBI_00019332\",
+                    \"isPrimary\": true,
+                    \"FullType\": \"http://purl.obolibrary.org/obo/OBI_0001937\",
+                    \"DomainLabel\": \"obo:OBI_00019332\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:string\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iv1_adjuvant_list\\\"},{\\\"columnName\\\":\\\"Values\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iv1_adjuvant_list\\\"},{\\\"columnName\\\":\\\"Values\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"ChangeInternalNodeLinksCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"initialEdges\",
+                \"type\": \"other\",
+                \"value\": []
+            },
+            {
+                \"name\": \"alignmentId\",
+                \"type\": \"other\",
+                \"value\": \"WSP2:WS5AL\"
+            },
+            {
+                \"name\": \"newEdges\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"edgeTargetId\": \"http://purl.obolibrary.org/obo/IAO_00000271\",
+                    \"edgeId\": \"http://purl.obolibrary.org/obo/RO_0000057\",
+                    \"edgeTargetUri\": \"http://purl.obolibrary.org/obo/IAO_0000027\",
+                    \"edgeSourceId\": \"http://purl.org/ske/kefed/kefed_obi_00001591\",
+                    \"edgeSourceUri\": \"http://purl.org/ske/kefed/kefed_obi_0000159\"
+                }]
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    },
+    {
+        \"commandName\": \"ChangeInternalNodeLinksCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"initialEdges\",
+                \"type\": \"other\",
+                \"value\": []
+            },
+            {
+                \"name\": \"alignmentId\",
+                \"type\": \"other\",
+                \"value\": \"WSP2:WS5AL\"
+            },
+            {
+                \"name\": \"newEdges\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"edgeTargetId\": \"http://purl.obolibrary.org/obo/OBI_00019331\",
+                    \"edgeId\": \"http://purl.obolibrary.org/obo/OBI_0001938\",
+                    \"edgeTargetUri\": \"http://purl.obolibrary.org/obo/OBI_0001933\",
+                    \"edgeSourceId\": \"http://purl.obolibrary.org/obo/IAO_00000271\",
+                    \"edgeSourceUri\": \"http://purl.obolibrary.org/obo/IAO_0000027\"
+                }]
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    },
+    {
+        \"commandName\": \"ChangeInternalNodeLinksCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"initialEdges\",
+                \"type\": \"other\",
+                \"value\": []
+            },
+            {
+                \"name\": \"alignmentId\",
+                \"type\": \"other\",
+                \"value\": \"WSP1:WS5AL\"
+            },
+            {
+                \"name\": \"newEdges\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"edgeTargetId\": \"http://www.w3.org/2002/07/owl#Class1\",
+                    \"edgeId\": \"http://purl.org/ske/kefed/kefed_obi_0000161\",
+                    \"edgeTargetUri\": \"http://www.w3.org/2002/07/owl#Class\",
+                    \"edgeSourceId\": \"http://purl.obolibrary.org/obo/OBI_00019331\",
+                    \"edgeSourceUri\": \"http://purl.obolibrary.org/obo/OBI_0001933\"
+                }]
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    },
+    {
+        \"commandName\": \"ChangeInternalNodeLinksCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"initialEdges\",
+                \"type\": \"other\",
+                \"value\": []
+            },
+            {
+                \"name\": \"alignmentId\",
+                \"type\": \"other\",
+                \"value\": \"WSP1:WS5AL\"
+            },
+            {
+                \"name\": \"newEdges\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"edgeTargetId\": \"http://purl.org/ske/kefed/kefed_obi_00001561\",
+                    \"edgeId\": \"http://purl.org/ske/kefed/1.0/parameterizes\",
+                    \"edgeTargetUri\": \"http://purl.org/ske/kefed/kefed_obi_0000156\",
+                    \"edgeSourceId\": \"http://purl.obolibrary.org/obo/OBI_00019331\",
+                    \"edgeSourceUri\": \"http://purl.obolibrary.org/obo/OBI_0001933\"
+                }]
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    },
+    {
+        \"commandName\": \"ChangeInternalNodeLinksCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"initialEdges\",
+                \"type\": \"other\",
+                \"value\": []
+            },
+            {
+                \"name\": \"alignmentId\",
+                \"type\": \"other\",
+                \"value\": \"WSP1:WS5AL\"
+            },
+            {
+                \"name\": \"newEdges\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"edgeTargetId\": \"http://purl.obolibrary.org/obo/IAO_00000272\",
+                    \"edgeId\": \"http://purl.obolibrary.org/obo/RO_0000056\",
+                    \"edgeTargetUri\": \"http://purl.obolibrary.org/obo/IAO_0000027\",
+                    \"edgeSourceId\": \"http://purl.org/ske/kefed/kefed_obi_00001591\",
+                    \"edgeSourceUri\": \"http://purl.org/ske/kefed/kefed_obi_0000159\"
+                }]
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    },
+    {
+        \"commandName\": \"ChangeInternalNodeLinksCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"alignmentId\",
+                \"type\": \"other\",
+                \"value\": \"WSP1:WS5AL\"
+            },
+            {
+                \"name\": \"initialEdges\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"edgeTargetId\": \"http://purl.obolibrary.org/obo/IAO_00000272\",
+                    \"edgeId\": \"http://purl.obolibrary.org/obo/RO_0000056\",
+                    \"edgeSourceId\": \"http://purl.org/ske/kefed/kefed_obi_00001591\"
+                }]
+            },
+            {
+                \"name\": \"newEdges\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"edgeTargetId\": \"http://purl.obolibrary.org/obo/IAO_00000272\",
+                    \"edgeId\": \"http://purl.obolibrary.org/obo/RO_0000057\",
+                    \"edgeTargetUri\": \"http://purl.obolibrary.org/obo/IAO_0000027\",
+                    \"edgeSourceId\": \"http://purl.org/ske/kefed/kefed_obi_00001591\",
+                    \"edgeSourceUri\": \"http://purl.org/ske/kefed/kefed_obi_0000159\"
+                }]
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    },
+    {
+        \"commandName\": \"ChangeInternalNodeLinksCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"initialEdges\",
+                \"type\": \"other\",
+                \"value\": []
+            },
+            {
+                \"name\": \"alignmentId\",
+                \"type\": \"other\",
+                \"value\": \"WSP1:WS5AL\"
+            },
+            {
+                \"name\": \"newEdges\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"edgeTargetId\": \"http://purl.obolibrary.org/obo/OBI_00019332\",
+                    \"edgeId\": \"http://purl.obolibrary.org/obo/OBI_0001938\",
+                    \"edgeTargetUri\": \"http://purl.obolibrary.org/obo/OBI_0001933\",
+                    \"edgeSourceId\": \"http://purl.obolibrary.org/obo/IAO_00000272\",
+                    \"edgeSourceUri\": \"http://purl.obolibrary.org/obo/IAO_0000027\"
+                }]
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_97bd4200-a43d-443d-a274-7f076c04bf7f a rr:TriplesMap .
+
+_:node1bioq7t94x1 km-dev:hasTriplesMap km-dev:TriplesMap_97bd4200-a43d-443d-a274-7f076c04bf7f .
+
+km-dev:TriplesMap_97bd4200-a43d-443d-a274-7f076c04bf7f km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x2 rr:tableName "data_from_james_query_whole_db_invivoassay.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasLogicalTable _:node1bioq7t94x2 .
+
+km-dev:TriplesMap_97bd4200-a43d-443d-a274-7f076c04bf7f rr:logicalTable _:node1bioq7t94x2 ;
+	rr:subjectMap _:node1bioq7t94x3 .
+
+_:node1bioq7t94x1 km-dev:hasSubjectMap _:node1bioq7t94x3 .
+
+_:node1bioq7t94x3 km-dev:isPartOfMapping _:node1bioq7t94x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://purl.obolibrary.org/obo/IAO_00000271" ;
+	rr:class obo:IAO_0000027 ;
+	rr:template "{host_taxon_data_item_uri}" .
+
+km-dev:PredicateObjectMap_882ae050-aadd-41a1-80ee-ae3380f76cc3 rr:predicate obo:OBI_0001938 .
+
+km-dev:RefObjectMap_a462ed38-1268-415c-a1e2-6267e2dedaa7 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_99a5d836-d4f5-413a-8187-605e15fe074c ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasObjectMap km-dev:RefObjectMap_a462ed38-1268-415c-a1e2-6267e2dedaa7 .
+
+km-dev:PredicateObjectMap_882ae050-aadd-41a1-80ee-ae3380f76cc3 rr:objectMap km-dev:RefObjectMap_a462ed38-1268-415c-a1e2-6267e2dedaa7 .
+
+km-dev:TriplesMap_97bd4200-a43d-443d-a274-7f076c04bf7f rr:predicateObjectMap km-dev:PredicateObjectMap_882ae050-aadd-41a1-80ee-ae3380f76cc3 .
+
+km-dev:PredicateObjectMap_882ae050-aadd-41a1-80ee-ae3380f76cc3 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_882ae050-aadd-41a1-80ee-ae3380f76cc3 .
+
+km-dev:TriplesMap_99a5d836-d4f5-413a-8187-605e15fe074c a rr:TriplesMap .
+
+_:node1bioq7t94x1 km-dev:hasTriplesMap km-dev:TriplesMap_99a5d836-d4f5-413a-8187-605e15fe074c .
+
+km-dev:TriplesMap_99a5d836-d4f5-413a-8187-605e15fe074c km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x4 rr:tableName "data_from_james_query_whole_db_invivoassay.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasLogicalTable _:node1bioq7t94x4 .
+
+km-dev:TriplesMap_99a5d836-d4f5-413a-8187-605e15fe074c rr:logicalTable _:node1bioq7t94x4 ;
+	rr:subjectMap _:node1bioq7t94x5 .
+
+_:node1bioq7t94x1 km-dev:hasSubjectMap _:node1bioq7t94x5 .
+
+_:node1bioq7t94x5 km-dev:isPartOfMapping _:node1bioq7t94x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://purl.obolibrary.org/obo/OBI_00019331" ;
+	rr:class obo:OBI_0001933 ;
+	rr:template "{host_taxon_value_specification_uri}" .
+
+km-dev:PredicateObjectMap_2e84fbd3-8a3b-4150-b814-90e46dcfed40 rr:predicate <http://purl.org/ske/kefed/1.0/parameterizes> .
+
+km-dev:RefObjectMap_f20b00ac-467a-4b2e-ba61-6db6223d10df a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_99268751-2247-4fb3-b11e-1aad76e66c35 ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasObjectMap km-dev:RefObjectMap_f20b00ac-467a-4b2e-ba61-6db6223d10df .
+
+km-dev:PredicateObjectMap_2e84fbd3-8a3b-4150-b814-90e46dcfed40 rr:objectMap km-dev:RefObjectMap_f20b00ac-467a-4b2e-ba61-6db6223d10df .
+
+km-dev:TriplesMap_99a5d836-d4f5-413a-8187-605e15fe074c rr:predicateObjectMap km-dev:PredicateObjectMap_2e84fbd3-8a3b-4150-b814-90e46dcfed40 .
+
+km-dev:PredicateObjectMap_2e84fbd3-8a3b-4150-b814-90e46dcfed40 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_2e84fbd3-8a3b-4150-b814-90e46dcfed40 .
+
+km-dev:PredicateObjectMap_089e0d6e-6840-48db-9b01-d081f072ac63 rr:predicate <http://purl.org/ske/kefed/kefed_obi_0000161> .
+
+km-dev:RefObjectMap_633a34a8-e2b4-448a-8eb7-82e599a7cb80 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_c2f294b1-d84a-462e-82df-296d51a9bb7d ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasObjectMap km-dev:RefObjectMap_633a34a8-e2b4-448a-8eb7-82e599a7cb80 .
+
+km-dev:PredicateObjectMap_089e0d6e-6840-48db-9b01-d081f072ac63 rr:objectMap km-dev:RefObjectMap_633a34a8-e2b4-448a-8eb7-82e599a7cb80 .
+
+km-dev:TriplesMap_99a5d836-d4f5-413a-8187-605e15fe074c rr:predicateObjectMap km-dev:PredicateObjectMap_089e0d6e-6840-48db-9b01-d081f072ac63 .
+
+km-dev:PredicateObjectMap_089e0d6e-6840-48db-9b01-d081f072ac63 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_089e0d6e-6840-48db-9b01-d081f072ac63 .
+
+km-dev:TriplesMap_4dea83d6-7d9b-456f-9fef-4ca8fb806ce6 a rr:TriplesMap .
+
+_:node1bioq7t94x1 km-dev:hasTriplesMap km-dev:TriplesMap_4dea83d6-7d9b-456f-9fef-4ca8fb806ce6 .
+
+km-dev:TriplesMap_4dea83d6-7d9b-456f-9fef-4ca8fb806ce6 km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x6 rr:tableName "data_from_james_query_whole_db_invivoassay.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasLogicalTable _:node1bioq7t94x6 .
+
+km-dev:TriplesMap_4dea83d6-7d9b-456f-9fef-4ca8fb806ce6 rr:logicalTable _:node1bioq7t94x6 ;
+	rr:subjectMap _:node1bioq7t94x7 .
+
+_:node1bioq7t94x1 km-dev:hasSubjectMap _:node1bioq7t94x7 .
+
+_:node1bioq7t94x7 km-dev:isPartOfMapping _:node1bioq7t94x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://purl.obolibrary.org/obo/IAO_00000272" ;
+	rr:class obo:IAO_0000027 ;
+	rr:template "{iv1_adjuvant_data_item}" .
+
+km-dev:PredicateObjectMap_c5567a4c-3dcb-4cd8-8f6a-fbf2eba2d9ce rr:predicate obo:OBI_0001938 .
+
+km-dev:RefObjectMap_898fe1d6-6aa9-4bc5-bf28-3637d23bde39 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_705ecc6c-8de6-4435-9d89-6733138c4da3 ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasObjectMap km-dev:RefObjectMap_898fe1d6-6aa9-4bc5-bf28-3637d23bde39 .
+
+km-dev:PredicateObjectMap_c5567a4c-3dcb-4cd8-8f6a-fbf2eba2d9ce rr:objectMap km-dev:RefObjectMap_898fe1d6-6aa9-4bc5-bf28-3637d23bde39 .
+
+km-dev:TriplesMap_4dea83d6-7d9b-456f-9fef-4ca8fb806ce6 rr:predicateObjectMap km-dev:PredicateObjectMap_c5567a4c-3dcb-4cd8-8f6a-fbf2eba2d9ce .
+
+km-dev:PredicateObjectMap_c5567a4c-3dcb-4cd8-8f6a-fbf2eba2d9ce a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_c5567a4c-3dcb-4cd8-8f6a-fbf2eba2d9ce .
+
+km-dev:TriplesMap_705ecc6c-8de6-4435-9d89-6733138c4da3 a rr:TriplesMap .
+
+_:node1bioq7t94x1 km-dev:hasTriplesMap km-dev:TriplesMap_705ecc6c-8de6-4435-9d89-6733138c4da3 .
+
+km-dev:TriplesMap_705ecc6c-8de6-4435-9d89-6733138c4da3 km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x8 rr:tableName "data_from_james_query_whole_db_invivoassay.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasLogicalTable _:node1bioq7t94x8 .
+
+km-dev:TriplesMap_705ecc6c-8de6-4435-9d89-6733138c4da3 rr:logicalTable _:node1bioq7t94x8 ;
+	rr:subjectMap _:node1bioq7t94x9 .
+
+_:node1bioq7t94x1 km-dev:hasSubjectMap _:node1bioq7t94x9 .
+
+_:node1bioq7t94x9 km-dev:isPartOfMapping _:node1bioq7t94x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://purl.obolibrary.org/obo/OBI_00019332" ;
+	rr:class obo:OBI_0001933 ;
+	rr:template "{iv1_adjuvant_value_specification}" .
+
+km-dev:PredicateObjectMap_05cbf1ed-bdca-45a6-8b96-6def082fc130 rr:predicate obo:OBI_0001937 .
+
+_:node1bioq7t94x10 rr:column "[\"iv1_adjuvant_list\",\"Values\"]" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#string" ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasObjectMap _:node1bioq7t94x10 .
+
+km-dev:PredicateObjectMap_05cbf1ed-bdca-45a6-8b96-6def082fc130 rr:objectMap _:node1bioq7t94x10 .
+
+km-dev:TriplesMap_705ecc6c-8de6-4435-9d89-6733138c4da3 rr:predicateObjectMap km-dev:PredicateObjectMap_05cbf1ed-bdca-45a6-8b96-6def082fc130 .
+
+km-dev:PredicateObjectMap_05cbf1ed-bdca-45a6-8b96-6def082fc130 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_05cbf1ed-bdca-45a6-8b96-6def082fc130 .
+
+km-dev:TriplesMap_99268751-2247-4fb3-b11e-1aad76e66c35 a rr:TriplesMap .
+
+_:node1bioq7t94x1 km-dev:hasTriplesMap km-dev:TriplesMap_99268751-2247-4fb3-b11e-1aad76e66c35 .
+
+km-dev:TriplesMap_99268751-2247-4fb3-b11e-1aad76e66c35 km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x11 rr:tableName "data_from_james_query_whole_db_invivoassay.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasLogicalTable _:node1bioq7t94x11 .
+
+km-dev:TriplesMap_99268751-2247-4fb3-b11e-1aad76e66c35 rr:logicalTable _:node1bioq7t94x11 ;
+	rr:subjectMap _:node1bioq7t94x12 .
+
+_:node1bioq7t94x1 km-dev:hasSubjectMap _:node1bioq7t94x12 .
+
+_:node1bioq7t94x12 km-dev:isPartOfMapping _:node1bioq7t94x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://purl.org/ske/kefed/kefed_obi_00001561" ;
+	rr:class <http://purl.org/ske/kefed/kefed_obi_0000156> ;
+	rr:template "{prov_ctx_uri}" .
+
+km-dev:TriplesMap_c2f294b1-d84a-462e-82df-296d51a9bb7d a rr:TriplesMap .
+
+_:node1bioq7t94x1 km-dev:hasTriplesMap km-dev:TriplesMap_c2f294b1-d84a-462e-82df-296d51a9bb7d .
+
+km-dev:TriplesMap_c2f294b1-d84a-462e-82df-296d51a9bb7d km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x13 rr:tableName "data_from_james_query_whole_db_invivoassay.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasLogicalTable _:node1bioq7t94x13 .
+
+km-dev:TriplesMap_c2f294b1-d84a-462e-82df-296d51a9bb7d rr:logicalTable _:node1bioq7t94x13 ;
+	rr:subjectMap _:node1bioq7t94x14 .
+
+_:node1bioq7t94x1 km-dev:hasSubjectMap _:node1bioq7t94x14 .
+
+_:node1bioq7t94x14 km-dev:isPartOfMapping _:node1bioq7t94x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://www.w3.org/2002/07/owl#Class1" ;
+	rr:class owl:Class ;
+	rr:template "http://purl.obolibrary.org/obo/NCBITaxon_{host_taxon_id}" .
+
+km-dev:TriplesMap_aba43c47-2253-46ac-89a2-f52b06928834 a rr:TriplesMap .
+
+_:node1bioq7t94x1 km-dev:hasTriplesMap km-dev:TriplesMap_aba43c47-2253-46ac-89a2-f52b06928834 .
+
+km-dev:TriplesMap_aba43c47-2253-46ac-89a2-f52b06928834 km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x15 rr:tableName "data_from_james_query_whole_db_invivoassay.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasLogicalTable _:node1bioq7t94x15 .
+
+km-dev:TriplesMap_aba43c47-2253-46ac-89a2-f52b06928834 rr:logicalTable _:node1bioq7t94x15 ;
+	rr:subjectMap _:node1bioq7t94x16 .
+
+_:node1bioq7t94x1 km-dev:hasSubjectMap _:node1bioq7t94x16 .
+
+_:node1bioq7t94x16 km-dev:isPartOfMapping _:node1bioq7t94x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://purl.org/ske/kefed/kefed_obi_00001591" ;
+	rr:class <http://purl.org/ske/kefed/kefed_obi_0000159> ;
+	rr:template "{experiment_uri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_01469185-4c58-4610-81a6-d8a2535019a7 rr:predicate obo:RO_0000057 .
+
+km-dev:RefObjectMap_850674ab-6581-4b7d-9521-7e8c834e01c6 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_97bd4200-a43d-443d-a274-7f076c04bf7f ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasObjectMap km-dev:RefObjectMap_850674ab-6581-4b7d-9521-7e8c834e01c6 .
+
+km-dev:PredicateObjectMap_01469185-4c58-4610-81a6-d8a2535019a7 rr:objectMap km-dev:RefObjectMap_850674ab-6581-4b7d-9521-7e8c834e01c6 .
+
+km-dev:TriplesMap_aba43c47-2253-46ac-89a2-f52b06928834 rr:predicateObjectMap km-dev:PredicateObjectMap_01469185-4c58-4610-81a6-d8a2535019a7 .
+
+km-dev:PredicateObjectMap_01469185-4c58-4610-81a6-d8a2535019a7 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_01469185-4c58-4610-81a6-d8a2535019a7 .
+
+km-dev:PredicateObjectMap_849ca97f-101d-4fab-a2f6-71173db54cad rr:predicate obo:RO_0000057 .
+
+km-dev:RefObjectMap_20ca5121-3ec7-4eb7-be38-c589ba413463 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_4dea83d6-7d9b-456f-9fef-4ca8fb806ce6 ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasObjectMap km-dev:RefObjectMap_20ca5121-3ec7-4eb7-be38-c589ba413463 .
+
+km-dev:PredicateObjectMap_849ca97f-101d-4fab-a2f6-71173db54cad rr:objectMap km-dev:RefObjectMap_20ca5121-3ec7-4eb7-be38-c589ba413463 .
+
+km-dev:TriplesMap_aba43c47-2253-46ac-89a2-f52b06928834 rr:predicateObjectMap km-dev:PredicateObjectMap_849ca97f-101d-4fab-a2f6-71173db54cad .
+
+km-dev:PredicateObjectMap_849ca97f-101d-4fab-a2f6-71173db54cad a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1bioq7t94x1 .
+
+_:node1bioq7t94x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_849ca97f-101d-4fab-a2f6-71173db54cad .
