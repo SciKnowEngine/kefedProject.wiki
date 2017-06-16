@@ -91,6 +91,6 @@ Data table we use for Karma Modeling: [data_from_james_query_whole_db_invivoassa
 
 # Karma Model
 
-![Screenshot](documents/karmaScreenShot.png)
+![Screenshot](documents/karma_screenshot.png)
 
 
