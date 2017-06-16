@@ -6,3 +6,5 @@ In order to make this representation as *explicit* as possible, when instantiate
 
 ![Example](documents/kefed_iedb_data_example.png)
 [\[full-size image\]](documents/kefed_iedb_data_example.png)
+
+This is essentially an extension of the initial work from modeling the 4 study papers (with some key differences). This forms the basis for our Karma-based modeling of actual data from the IEDB publicly-released database.  
