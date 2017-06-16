@@ -87,7 +87,7 @@ This returns all data from the relevant epitope page pertaining to a assay type 
 
 [\[IEDB Download Page\]](http://www.iedb.org/database_export_v3.php)[\[Schema\]](http://www.iedb.org/doc/iedb_public_erd.pdf)[\[sql dump\]](http://www.iedb.org/downloader.php?file_name=doc/iedb_public.sql.gz)
 
-Data table we use for Karma Modeling: 
+Data table we use for Karma Modeling: [data_from_james_query_whole_db_invivoassay.csv](documents/data_from_james_query_whole_db_invivoassay.csv)
 
 # Karma Models
 
