@@ -143,7 +143,9 @@ For each independent variable, perform the following additional steps:
 1. link the `value_specification` to the `provenance_context` via `parameterizes`
 1. link the `experiment` object to the `data_item` object. 
 
-This translates to 8 commands in the Karma interface: 
+This translates to 8 commands in the Karma interface: 3 x SubmitPythonTransformationCommand, and all the others. We don't know exactly what these commands are as we execute them, but since we will need to repeat all 8 for each new column in the data table, we should attempt to write a scripting interface to speed this process up somewhat. 
+
+Here are two examples of the form of these commands for adding python transformations for the URI columns.
 
 **SubmitPythonTransformationCommand** for a new data_item column with URI:
 ```
