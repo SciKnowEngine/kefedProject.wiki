@@ -137,3 +137,8 @@ For each independent variable, perform the following additional steps:
     hash_object = hashlib.md5(v.encode())
     return stem + hash_object.hexdigest()
 ```
+1. assign semantic types to the two uri column
+1. assign an object->property to the value column 
+1. link the `data_item` to the `value_specification` objects
+1. link the `value_specification to the `provenance_context` via `parameterizes`
+1. link the `experiment` object to the `data_item` object. 
