@@ -116,17 +116,18 @@ Some observations:
 
 # Karma Model, iteration 2
 
-* Fixing the issues with uuids: 
-    * If we are encoding a URI for an experimental variable: `http://www.iedb.org/lod/data_item/<variable_name>/<bcell_id>`
-    * If we are encoding a URI for a text value which we want to be a unique URI, we use a hashing mechanism. 
+Fixing the issues with uuids: 
 
-* For each independent variable, perform the following additional steps:
-    1. add a new column through a PythonTransformation for a `data item` uri
-        * `return 'http://www.iedb.org/lod/data_item/<variable>/' + getValue("bcell_id")`
-    1. add a new column through a PythonTransformation for a `value specification` uri
-        * `return 'http://www.iedb.org/lod/value_specification/<variable>/' + getValue("bcell_id")`
-    1. add a new column through a PythonTransformation for a `value specification` value
-        *  Use the following code: 
+1. If we are encoding a URI for an experimental variable: `http://www.iedb.org/lod/data_item/<variable_name>/<bcell_id>`
+1. If we are encoding a URI for a text value which we want to be a unique URI, we use a hashing mechanism. 
+
+For each independent variable, perform the following additional steps:
+1. add a new column through a PythonTransformation for a `data item` uri
+    * `return 'http://www.iedb.org/lod/data_item/<variable>/' + getValue("bcell_id")`
+1. add a new column through a PythonTransformation for a `value specification` uri
+    * `return 'http://www.iedb.org/lod/value_specification/<variable>/' + getValue("bcell_id")`
+1. add a new column through a PythonTransformation for a `value specification` value
+    *  Use the following code: 
 ```
     import hashlib
     v = getValue("Values")
