@@ -137,8 +137,67 @@ For each independent variable, perform the following additional steps:
     hash_object = hashlib.md5(v.encode())
     return stem + hash_object.hexdigest()
 ```
-1. assign semantic types to the two uri column
+1. assign semantic types to the two uri columns
 1. assign an object->property to the value column 
 1. link the `data_item` to the `value_specification` objects
 1. link the `value_specification` to the `provenance_context` via `parameterizes`
 1. link the `experiment` object to the `data_item` object. 
+
+This translates to 8 commands in the Karma interface: 
+
+SubmitPythonTransformationCommand:
+```
+ {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"<INPUT_COLUMN_NAME>\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"<NEW_NAME_FOR_COLUMN>\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"return 'http://www.iedb.org/lod/data_item/<VARIABLE_NAME>/' + getValue(\\\"bcell_id\\\")\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"bcell_id\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"<NEW_NAME_FOR_COLUMN>\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    
+```
