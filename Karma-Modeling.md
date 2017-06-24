@@ -113,3 +113,18 @@ Some observations:
 1. The Karma tool does quite a nice job of allowing us to work around the issue of OBO foundry identifiers since when you mouse over nodes in the interface, the label and comments appear in the tool. This makes it perfectly doable to create models here.  
 1. This data could legitimately be packaged as [nanopublications](http://nanopub.org/wordpress/) or some semantic equivalent. 
 1. This could be a nice compelling story for a paper (see https://w3id.org/semsci/ as a possible venue) 
+
+# Karma Model, iteration 2
+
+* Fixing the issues with uuids: 
+    * If we are encoding a URI for an experimental variable: `http://www.iedb.org/lod/data_item/<variable_name>/<bcell_id>`
+    * If we are encoding a URI for a text value which we want to be a unique URI, we use a hashing mechanism. 
+```
+    import hashlib
+    v = getValue("Values")
+    if v == 'NULL':
+         return v
+    stem = 'http://www.iedb.org/value_specification/iv1_adjuvant/'
+    hash_object = hashlib.md5(v.encode())
+    return stem + hash_object.hexdigest()
+```
