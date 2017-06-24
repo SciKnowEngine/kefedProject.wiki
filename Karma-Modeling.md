@@ -201,7 +201,7 @@ This translates to 8 commands in the Karma interface:
     },
     
 ```
-**SubmitPythonTransformationCommand** for a new value_specification column with data_value:
+**SubmitPythonTransformationCommand** for a new value_specification column with data_value (note the use of hashing to encode string value as a URI):
 ```
  {
         \"commandName\": \"SubmitPythonTransformationCommand\",
@@ -230,7 +230,7 @@ This translates to 8 commands in the Karma interface:
             {
                 \"name\": \"transformationCode\",
                 \"type\": \"other\",
-                \"value\": \"import hashlib\\nv = getValue(\\\"Values\\\")\\nif v == 'NULL':\\n   return v\\nstem = 'http://www.iedb.org/value_specification/iv1_adjuvant/'\\nhash_object = hashlib.md5(v.encode())\\nreturn stem + hash_object.hexdigest()\"
+                \"value\": \"import hashlib\\nv = getValue(\\\"Values\\\")\\nif v == 'NULL':\\n   return v\\nstem = 'http://www.iedb.org/value_specification/<VARIABLE_NAME>/'\\nhash_object = hashlib.md5(v.encode())\\nreturn stem + hash_object.hexdigest()\"
             },
             {
                 \"name\": \"errorDefaultValue\",
