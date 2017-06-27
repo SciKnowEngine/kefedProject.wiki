@@ -3,7 +3,7 @@ Here we describe initial KEfED modeling efforts restricted to a set of four pape
 # Initial papers
 
 * [PMID 9499101](http://europepmc.org/articles/PMC109540/)
-    * Figures 3 and 4, Table 3 challenge assay after immunization
+    * Figures 3 and 4, Table 3 challenge assay after immunization (BCell Assay)
 * [PMID 19224639](http://europepmc.org/articles/PMC2759087)
     * Figure 1C and Supporting Information Table 1 challenge assay after immunization
 * [PMID 14671086](http://europepmc.org/articles/PMC303425)
