@@ -1,9 +1,10 @@
 * **[Home](Home)**
-* **[1: Case Studies](Case-Studies)**
+* **[1: KEfED Modeling Approach](KEfED-Modeling-Approach)**
+* **[2: Case Studies](Case-Studies)**
     * [IEDB Example Papers](IEDB-Study-Papers)
-* **[2. The kefed.io system](kefed.io)**
+* **[3. The kefed.io system](kefed.io)**
     * [Milestones and Tasks](kefed.io-Milestones-and-Tasks)
     * [User Stories](User-Stories)
-* **[3. KEfED OBI Model](KEfED-OBI-Model)**
+* **[4. KEfED OBI Model](KEfED-OBI-Model)**
     * [OBI Notes](OBI-Notes)
-* **[4. Karma Modeling](Karma-Modeling)**
+* **[5. Karma Modeling](Karma-Modeling)**
