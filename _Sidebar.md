@@ -1,6 +1,6 @@
 * **[Home](Home)**
 * **[Work Plan](Work-Plan)**
-* **[1: Domains](Domain-Breakdown)**
+* **[1: Case Studies](Case-Studies)**
     * [IEDB Example Papers](IEDB-Study-Papers)
 * **[2. The kefed.io system](kefed.io)**
     * [Milestones and Tasks](kefed.io-Milestones-and-Tasks)
