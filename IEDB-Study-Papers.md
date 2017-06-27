@@ -34,12 +34,7 @@ We redesigned this following feedback in order to match the existing design of t
 ![KEfED model](documents/9499101-fig3+4-v2-kefed_model.png)
 [\[pdf\]](documents/9499101-fig3+4-v2-kefed_model.pdf)
 
-with the following substructure for each data element.
-
-![KEfED model](documents/9499101-fig3+4-v2-data_structures.png)
-[\[pdf\]](documents/9499101-fig3+4-v2-data_structures.pdf)
-
-Furthermore, one of the goals of this modeling work is also to add a 'part-of' relationship where a subsection of a more fine-grained model can be incorporated into a single process. It is currently unclear how to effectively model that in OBI.
+One of the goals of this modeling work is also to add a 'part-of' relationship where a subsection of a more fine-grained model can be incorporated into a single process. It is currently unclear how to effectively model that in OBI.
 
 ![KEfED model](documents/9499101-fig3+4-v2a-kefed_model.png)
 [\[pdf\]](documents/9499101-fig3+4-v2a-kefed_model.pdf)
