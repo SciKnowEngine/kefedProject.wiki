@@ -1,6 +1,6 @@
 * **[Home](Home)**
 * **[Work Plan](Work-Plan)**
-* **[1: Study Papers](Study-Papers)**
+* **[1: Study Papers](IEDB-Study-Papers)**
 * **[2. The kefed.io system](kefed.io)**
     * [Milestones and Tasks](kefed.io-Milestones-and-Tasks)
     * [User Stories](User-Stories)
