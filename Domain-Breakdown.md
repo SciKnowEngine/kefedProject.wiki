@@ -4,4 +4,3 @@ We are actively developing the KEfED methodology in service of several domains.
 2. Molecular Interactions
 3. Systems Neuroscience
 
-Currently, we are only actively pursuing work in the area of immunoepitopes. 
