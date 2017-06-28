@@ -1,5 +1,7 @@
 IEDB uses implicit, heuristic templates to provide a pragmatic modeling approach for surveying the literature over a large number of different experimental studies involving immunoepitopes. 
 
+# B-Cell 
+
 For B-Cell mediated responses, these subtypes fall into the following high-level categories:
 
 * Administration in vivo
@@ -19,4 +21,5 @@ For B-Cell mediated responses, these subtypes fall into the following high-level
 * Transplant/transfusion
 * Unknown
 
+On the [IEDB Example Papers](IEDB-Example-Papers) page, we are working through the example provided by Richardson et al 1998, PMID9499101 to examine an example `Administration in vivo` protocol as a way of looking at this. The goal will be to extend this simple model to include other protocol types.
   
