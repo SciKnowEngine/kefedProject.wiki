@@ -10,7 +10,7 @@ For B-Cell mediated responses, these subtypes fall into the following high-level
     * Environmental exposure to endemic/ubiquitous agent without evidence for disease
     * Exposure with existing immune reactivity without evidence for disease
 * No immunization
-* Occurrence of ...
+* Occurrence of *<X>*
     * Occurrence of allergy
     * Occurrence of autoimmune disease
     * Occurrence of cancer
