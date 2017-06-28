@@ -12,10 +12,10 @@ For B-Cell mediated responses, these subtypes fall into the following high-level
 * No immunization
 * Occurrence of *\<X\>*
     * Occurrence of allergy
-    * Occurrence of autoimmune disease
-    * Occurrence of cancer
     * Occurrence of disease
-    * Occurrence of infectious disease
+        * Occurrence of autoimmune disease
+        * Occurrence of cancer
+        * Occurrence of infectious disease
 * Transplant/transfusion
 * Unknown
 
