@@ -8,4 +8,4 @@
     * [User Stories](User-Stories)
 * **[4. KEfED OBI Model](KEfED-OBI-Model)**
     * [OBI Notes](OBI-Notes)
-* **[5. Karma Modeling](IEDB-pDatabase-Karma-Modeling-Notes)**
+* **[5. Karma Modeling](IEDB-Database-Karma-Modeling-Notes)**
