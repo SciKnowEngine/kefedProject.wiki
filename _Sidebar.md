@@ -2,7 +2,7 @@
 * **[1: KEfED Modeling Approach](KEfED-Modeling-Approach)**
 * **[2: Case Studies](Case-Studies)**
     * [IEDB Example Papers](IEDB-Study-Papers)
-    * [IEDB Surveys](IEDB-Surveys)
+    * [IEDB Surveys](Surveys-of-IEDB-Experimental-Types)
 * **[3. The kefed.io system](kefed.io)**
     * [Milestones and Tasks](kefed.io-Milestones-and-Tasks)
     * [User Stories](User-Stories)
