@@ -1,8 +1,10 @@
 IEDB uses implicit, heuristic templates to provide a pragmatic modeling approach for surveying the literature over a large number of different experimental studies involving immunoepitopes. 
 
-# B-Cell 
+# T-Cell and B-Cell responses 
 
-For B-Cell mediated responses, these subtypes fall into the following high-level categories:
+These seem to fall into the same overall structure from examination of the tcell and bcell tables 
+
+These types and subtypes fall into the following high-level categories:
 
 * Administration in vivo
     * Administration in vivo to cause disease
