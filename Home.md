@@ -4,3 +4,5 @@ This is intended as a living document to serve as a detailed record of the work 
 
 All pages pertaining to these items are available from links in the sidebar (&#8594;), which means they're visible from every page in the wiki.
 
+**Links:**
+* kefed.io: [https://github.com/SciKnowEngine/kefed.io](https://github.com/SciKnowEngine/kefed.io)
