@@ -48,5 +48,6 @@ http {
 ```
 Here are instructions to install nginx:
 - https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
-- Here are instructions to run nginx from the command line. 
+
+Here are instructions to run nginx from the command line. 
 - https://www.nginx.com/resources/wiki/start/topics/tutorials/commandline/
