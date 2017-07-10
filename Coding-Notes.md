@@ -4,7 +4,8 @@ Note that this configuration leaves our Elastic Search installation vulnerable t
 We therefore set up an nginx server to act as a proxy and block access to DELETE and UPDATE (as described in this post):
 http://stackoverflow.com/questions/14115475/easy-way-to-make-an-elasticsearch-server-read-only
 Here is a copy of the configuration file for NGINX from the stackoverflow link above:
-# Run me with:
+```
+ Run me with:
 #
 #     $ nginx -c path/to/this/file
 #
@@ -44,7 +45,8 @@ http {
   }
 
 }
+```
 Here are instructions to install nginx:
-https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
-Here are instructions to run nginx from the command line. 
-https://www.nginx.com/resources/wiki/start/topics/tutorials/commandline/
+- https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
+- Here are instructions to run nginx from the command line. 
+- https://www.nginx.com/resources/wiki/start/topics/tutorials/commandline/
