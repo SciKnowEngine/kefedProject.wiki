@@ -265,7 +265,11 @@ Link to latest Karma model: [data_from_james_query_whole_db_invivoassay.csv-mode
 
 It would be a significant amount of work to write scripts to edit the model files directly. Perhaps this is infrastructure that we could invest in at some point, but not now. 
 
-Link to Karma model for four independent variables plus simple measurement of the presence or absence of an effect: [data_from_james_query_whole_db_invivoassay.csv-model_22.ttl.txt](documents/data_from_james_query_whole_db_invivoassay.csv-model_22.ttl.txt)
+At present our latest Karma model is for four independent variables plus simple measurement of the presence or absence of an effect
+
+* [\[Karma R2RML File\]](documents/data_from_james_query_whole_db_invivoassay.csv-model_22.ttl.txt)
+* [\[RDF\]](documents/data_from_james_query_whole_db_invivoassay.rdf)
+* [\[JSON\]](documents/data_from_james_query_whole_db_invivoassay.json)
 
 Variables are encoded as `data item` and `value specification` entities, linked to `experiment` and `provenance_context` instances to form a data table for that particular experiment. This could be thought of as a mapping from a database table (or view / query) to a generated graph model. 
 
