@@ -10,4 +10,4 @@
 * **[4. KEfED OBI Model](KEfED-OBI-Model)**
     * [OBI Notes](OBI-Notes)
 * **[5. Karma Modeling Notes](IEDB-Database-Karma-Modeling-Notes)**
-* **[6. Coding Notes](Coding-Notes)
+* **[6. Coding Notes](Coding-Notes)**
