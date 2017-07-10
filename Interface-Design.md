@@ -1,0 +1,1 @@
+![mockup](documents/manualMockupOfDashboard.JPG)
