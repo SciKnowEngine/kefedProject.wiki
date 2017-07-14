@@ -1,26 +1,16 @@
 # Basic plan + capabilities 
 
-We use the mxgraph application platform as the base for the application with the following components:
+1. Finalize basic mechanism for saving model
+2. Define Dashboard + Overall Application Design
+3. Work with preexisting model elements
+   a. Study Design
+   b. Components (Processes, Entities, Variables)
+4. Extended properties of KEfED workflow elements in the model
+   a. This is particularly difficult for variables and their scales
+5. Spreadsheet design (emulating previous KEfED editor)
+   a. what proxy systems can we use from Polymer?
 
-1. list of resources on the left : drawn from OBI terms + capability of adding new elements.
-     - use the basic element set of graphics
-2. main drawing palette with drag and drop from the left hand panel of resources
-     - move elements around
-     - draw edges between nodes: 
-         - [variable] ---parameterize--> [material-entity/measurement-datum/planned-process]
-         - [material-entity/measurement-datum] ---is_specified_input_to --> [planned-process]
-         - [planned-process] ---is_specified_output_of --> [material-entity/measurement-datum]
-         - [planned-process] ---provides_input_to --> [planned-process]
-3. edit / add metadata to each element
-     - variables link to value specifications
-     - material-entity links to the terminology + names etc. 
-     - planned-process links to terminology + names etc. 
-4. Capability to save + load KEfED model to the underlying database 
-5. Create an organization of models on the server based on 'Study Design'.
-6. Zoom into the sub-processes in a service process to nest models together.
-7. Functions that are implemented in the `draw.io` / `mxGraph` interface:
-![Menubar](documents/menubar.png)
-     - This includes Zoom, Undo/Redo and Menu items
+What about reuse and integration from DIG?
 -----
 # Milestones
 
