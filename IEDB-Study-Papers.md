@@ -39,6 +39,11 @@ One of the goals of this modeling work is also to add a 'part-of' relationship w
 ![KEfED model](documents/9499101-fig3+4-v2a-kefed_model.png)
 [\[pdf\]](documents/9499101-fig3+4-v2a-kefed_model.pdf)
 
+Finally, when we add representations for all the variables and measurements for this specific experiment, the design looks like this:
+
+![KEfED model](documents/pmid9499101-f2+3+4+5.svg.jpg)
+[\[pdf\]](documents/pmid9499101-f2+3+4+5.svg.pdf)
+
 
 
 
