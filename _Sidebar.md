@@ -3,6 +3,7 @@
 * **[2: Case Studies](Case-Studies)**
     * [IEDB Example Papers](IEDB-Study-Papers)
     * [IEDB Surveys](Surveys-of-IEDB-Experimental-Types)
+    * [Representing Experiential Data](Representing-Experience)
 * **[3. The kefed.io system](kefed.io)**
     * [Milestones and Tasks](kefed.io-Milestones-and-Tasks)
     * [User Stories](User-Stories)
